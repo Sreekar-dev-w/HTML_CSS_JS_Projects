@@ -1,0 +1,222 @@
+﻿<!doctype html>
+<html>
+  <!--
+  <head>
+    <title>All Basics in HTML</title>
+
+    <link rel="icon" type="image/jpg" href="../../../../Users/chiva/Documents/assets/images.jpg" />
+  </head>
+
+  <body>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio aut
+      dignissimos quae assumenda amet aspernatur eius nam harum doloribus animi
+      saepe nostrum ipsum, reiciendis exercitationem maxime temporibus
+      distinctio, illum veniam?
+    </p>
+
+    <p>
+      <span style="background-color: cyan">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis
+        voluptatum placeat at eos ad velit vitae voluptas ut
+      </span>
+
+      possimus earum. Eos, odio possimus!
+    </p>
+
+    <div style="background-color: red">
+      Libero autem voluptatibus alias quaerat debitis quos.
+    </div>
+
+    <br />
+
+    <a href="https://en.wikipedia.org/wiki/Anime"> Click For a Surprise </a>
+    <audio controls>
+      <source src="Needed/Bujji-MassTamilan.fm.mp3" type="audio/mpeg" />
+    </audio>
+
+    <br /><br />
+
+    <img src="../../../../Users/chiva/Documents/assets/images.jpg" height="200" />
+
+    <br /><br />
+
+    <video width="300px" controls loop muted>
+      <source src="../../../../Users/chiva/Documents/assets/funny_video.mp4" />
+    </video>
+
+    <br /><br />
+
+    Unordered List and Ordered List Along with Description list 
+    <ul>
+      <h3>Groceries List</h3>
+      <li>Milk</li>
+      <li>Bread</li>
+      <li>Coffee</li>
+      <ul>
+        <li>Cream</li>
+        <li>Barista</li>
+      </ul>
+    </ul>
+    <ol>
+      <h3>Groceries List</h3>
+      <li>Milk</li>
+      <li>Bread</li>
+      <li>Coffee</li>
+      <ol>
+        <li>Cream</li>
+        <li>Barista</li>
+      </ol>
+    </ol>
+    <h1>Famous Cars</h1>
+    <dl style="background-color: lightgreen; border: 2px solid">
+      <dt>Dodge Charger</dt>
+      <dd style="color: blueviolet">
+        The 2026 Dodge Charger is a next-generation muscle car available in two-
+        and four-door hatchback styles, blending iconic American performance
+        with modern technology. Featuring standard all-wheel drive, it replaces
+        V8 engines with powerful 3.0L Hurricane twin-turbo inline-six (Sixpack)
+        engines or fully electric powertrains (Daytona), offering up to 670
+        horsepower.
+      </dd>
+      <dt>BMW 5 series</dt>
+      <dd style="color: blue">
+        The BMW 5 Series is a premium executive sedan that serves as the bridge
+        between the compact 3 Series and the flagship 7 Series. Known as a
+        "business athlete," it blends luxury, advanced technology, and sporty
+        driving dynamics
+      </dd>
+      <dt>Mercedes C class</dt>
+      <dd style="color: rgb(3, 53, 252)">
+        The Mercedes-Benz C-Class is a compact executive car, often called a
+        "Baby S-Class" due to its design, technology, and luxury, available as a
+        sedan and estate (station wagon). It focuses on comfort, safety, and a
+        sophisticated interior, featuring a 48V mild-hybrid engine lineup,
+        advanced MBUX infotainment, and an optional 4MATIC all-wheel-drive
+        system.
+      </dd>
+    </dl>
+    Tables:
+    <table border="1" style="background-color: black">
+      <tr align="center" style="background-color: aqua">
+        <th width="100">Summer</th>
+        <th width="100">winter</th>
+        <th width="100">Autumn</th>
+      </tr>
+      <tr align="center" style="background-color: darkorchid">
+        <td>Love</td>
+        <td>Hate</td>
+        <td>Dont know</td>
+      </tr>
+    </table>
+
+    <a href="https://google.com">
+      <button style="font-size: 25px" ; background-color:grey;>
+        Get googled
+      </button>
+    </a>
+
+    <h1>Basic Details Form Submission</h1>
+    <br />
+    <form method="POST" action="#">
+      <label for="username">Username:</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        placeholder="Lightning Mcqueen"
+        minlength="10"
+        maxlength="20"
+        required
+      />
+      <br />
+
+      <label for="email">Email:</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Jacksonstorm@gmail.com"
+      />
+      <br />
+
+      <label for="phone">Phone:</label>
+      <input type="tel" id="phone" name="phone" placeholder="9000302593" />
+      <br />
+
+      <label for="bday">Birthday:</label>
+      <input type="date" id="bday" name="bday" required /><br />
+
+      <label for="Password">Password:</label>
+      <input type="password" id="Password" name="password" /> <br />
+
+      <label>Title:</label><br />
+
+      <label for="Mr">Mr.</label>
+      <input type="radio" name="title" id="Mr" value="Mr" /><br />
+      here value keyword is used coz it contains the info to be sent to the db when the user selects a option 
+      in here its Mr so when user selects Mr as the option it becomes Mr is the title of the user and it is 
+      stored in the db (when backend is connected ) and then the working of for,id,name is as follows :
+      for:it creates the label for a specific input like it goes as this label is for a input whose id is Mr
+      name:it takes the input stores under whatever variable is given to the name attribute and then sends the data to the backend for eg: when user selects Mr the name was declared as title so then the backend gets it as Title=Mr
+      id:it is the unique identity of a variable maybe we can say that for accessing and stuff
+    
+      <label for="Ms">Ms.</label>
+      <input type="radio" name="title" id="Ms" value="Ms" /><br />
+
+      <label for="PhD">PhD</label>
+      <input type="radio" name="title" id="PhD" value="PhD" /><br />
+
+      <label for="Gender"> Gender:</label>
+      <select id="Gender">
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Crossiant">Crossiant</option>
+      </select>
+      <br />
+
+      <label for="check">Accept EULA</label>
+      <input type="checkbox" id="check" /><br />
+      <br />
+      <label for="comment">Comment:</label>
+      <textarea id="comment"></textarea><br />
+
+      <label for="file">File:</label>
+      <input type="file" id="file" /><br />
+
+      <input type="submit" value="Submit" />
+      <br />
+      <input type="reset" value="Reset" />
+    </form>
+
+    <header>
+      <h1>Puma HTML Site</h1>
+      <a href="">Home</a>
+      <a href="">About us</a>
+      <a href="">Contact us</a>
+      <a href="">Visit Us</a>
+      <hr />
+    </header>
+    <main>
+      <h3>Check out these shoes</h3>
+      <image
+        src="../../../../Users/chiva/Documents/assets/shopping (1).webp"
+        width="500"
+        alt="BMW Shoes launched recently"
+      ></image>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum
+        blanditiis voluptas aperiam ratione, veniam velit, porro reiciend is
+        alias repudiandae reprehenderit quam non d istinctio nostrum et at est!
+        Omnis, dignissimos cupiditate.
+      </p>
+    </main>
+    <hr />
+    <footer>
+      Made in India<br />
+      &copy; Puma<br />
+      <a href="mailto:Fake@gmail.com">Email us</a>
+    </footer>
+  </body>
+
+--></html>
