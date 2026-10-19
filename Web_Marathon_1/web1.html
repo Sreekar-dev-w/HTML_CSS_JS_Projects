@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indian Constitution — Dates, Acts &amp; Articles Cheat Sheet</title>
+<style>
+  :root{
+    --ink:#0d2b45;
+    --ink-2:#123a5e;
+    --paper:#f6f1e3;
+    --paper-2:#efe7d2;
+    --gold:#a97a28;
+    --gold-2:#c99a3f;
+    --maroon:#7a2e2e;
+    --line:#d8cba9;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1200px 800px at 10% -10%, #12456f 0%, transparent 60%),
+      radial-gradient(1000px 700px at 110% 0%, #1a5c8a 0%, transparent 55%),
+      var(--ink);
+    color:var(--paper);
+    font-family:'Iowan Old Style','Palatino Linotype',Georgia,'Noto Serif',serif;
+    padding:22px 14px 60px;
+  }
+  .wrap{max-width:720px;margin:0 auto;}
+  header{text-align:center;margin-bottom:22px;}
+  .seal{
+    width:44px;height:44px;margin:0 auto 10px;
+    border:2px solid var(--gold-2);border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .seal::before{
+    content:"";width:24px;height:24px;border-radius:50%;
+    background:repeating-conic-gradient(var(--gold-2) 0deg 15deg, transparent 15deg 30deg);
+    opacity:.9;
+  }
+  h1{font-size:1.4rem;margin:0 0 4px;color:#fbf6e6;letter-spacing:.02em;}
+  .sub{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-2);}
+
+  nav{
+    display:flex;gap:6px;flex-wrap:wrap;justify-content:center;
+    margin:20px 0 8px;font-family:'Helvetica Neue',Arial,sans-serif;
+  }
+  nav a{
+    font-size:.68rem;letter-spacing:.04em;text-transform:uppercase;
+    color:#e6dcc0;text-decoration:none;
+    border:1px solid rgba(201,154,63,.4);padding:6px 10px;border-radius:999px;
+  }
+  nav a:hover{background:rgba(201,154,63,.15);}
+
+  section{
+    background:var(--paper);
+    color:var(--ink);
+    border-radius:10px;
+    border:1px solid var(--line);
+    padding:20px 20px 16px;
+    margin:22px 0;
+    position:relative;
+  }
+  section::before{
+    content:"";position:absolute;inset:7px;
+    border:1px solid rgba(122,46,46,0.15);border-radius:6px;pointer-events:none;
+  }
+  h2{
+    font-size:1.05rem;
+    margin:0 0 4px;
+    color:var(--maroon);
+    display:flex;align-items:center;gap:8px;
+  }
+  h2 .num{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:.62rem;font-weight:700;letter-spacing:.08em;
+    color:var(--gold);border:1px solid var(--gold);
+    padding:2px 7px;border-radius:999px;
+  }
+  .section-note{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:.72rem;color:#6b5a34;margin:0 0 14px;
+  }
+
+  /* Timeline */
+  .timeline{list-style:none;margin:0;padding:0;}
+  .timeline li{
+    display:grid;grid-template-columns:64px 1fr;gap:12px;
+    padding:10px 0;border-top:1px dashed var(--line);
+  }
+  .timeline li:first-child{border-top:none;}
+  .t-year{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-weight:700;color:var(--maroon);font-size:.85rem;
+    padding-top:2px;
+  }
+  .t-body strong{color:var(--ink-2);}
+  .t-body{font-size:.9rem;line-height:1.42;}
+  .t-body .detail{display:block;font-size:.8rem;color:#5a4d2f;margin-top:2px;}
+
+  /* Article grid */
+  .art-group{margin-bottom:16px;}
+  .art-group h3{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:.68rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--gold);margin:0 0 8px;
+    border-bottom:1px solid var(--line);padding-bottom:4px;
+  }
+  .art-list{display:flex;flex-direction:column;gap:6px;}
+  .art-row{
+    display:grid;grid-template-columns:78px 1fr;gap:10px;
+    font-size:.88rem;line-height:1.35;
+    padding:5px 0;
+  }
+  .art-tag{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-weight:700;color:#fff;background:var(--ink-2);
+    font-size:.72rem;padding:3px 6px;border-radius:5px;
+    height:fit-content;text-align:center;
+  }
+
+  /* Numbers table */
+  .num-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .num-card{
+    background:var(--paper-2);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 12px 10px;
+  }
+  .num-card .big{
+    font-size:1.5rem;font-weight:700;color:var(--maroon);
+    line-height:1;
+  }
+  .num-card .label{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:.7rem;color:var(--ink-2);margin-top:4px;line-height:1.3;
+  }
+  @media (max-width:420px){
+    .num-grid{grid-template-columns:1fr 1fr;}
+    .num-card .big{font-size:1.25rem;}
+  }
+
+  .writs{display:flex;flex-wrap:wrap;gap:8px;}
+  .writ-chip{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:.78rem;background:var(--maroon);color:#fbf1e0;
+    padding:6px 11px;border-radius:999px;
+  }
+
+  footer{
+    text-align:center;font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:.65rem;letter-spacing:.06em;color:#8a7c56;margin-top:30px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="seal"></div>
+    <h1>Dates, Acts &amp; Articles</h1>
+    <div class="sub">Quick Revision Cheat Sheet</div>
+  </header>
+
+  <nav>
+    <a href="#timeline">Timeline</a>
+    <a href="#articles">Articles</a>
+    <a href="#numbers">Numbers</a>
+    <a href="#writs">Writs</a>
+  </nav>
+
+  <section id="timeline">
+    <h2><span class="num">01</span> Acts &amp; Amendments — Chronological</h2>
+    <p class="section-note">Every dated Act, Amendment and milestone from the notes, in order.</p>
+    <ul class="timeline">
+      <li><span class="t-year">1909</span><span class="t-body"><strong>Government of India Act, 1909</strong> — Morley-Minto Reforms<span class="detail">Enlarged legislative councils; indirect election introduced; separate electorates for Muslims; Satyendra P. Sinha — first Indian on Viceroy's Executive Council</span></span></li>
+      <li><span class="t-year">1919</span><span class="t-body"><strong>Government of India Act, 1919</strong> — Montagu-Chelmsford Reforms<span class="detail">Dyarchy in provinces; bicameral central legislature (Council of State + Legislative Assembly)</span></span></li>
+      <li><span class="t-year">1935</span><span class="t-body"><strong>Government of India Act, 1935</strong><span class="detail">All-India Federation (never enforced); Provincial Autonomy; dyarchy shifted to Centre; ~75% of Indian Constitution borrowed from this Act</span></span></li>
+      <li><span class="t-year">1937</span><span class="t-body"><strong>Federal Court</strong> established (under the 1935 Act)</span></li>
+      <li><span class="t-year">1946</span><span class="t-body"><strong>Cabinet Mission Plan</strong> — Constituent Assembly formed<span class="detail">389 members originally (296 British India + 93 princely states); sessions ran Dec 1946 – Nov 1949 (11 sessions)</span></span></li>
+      <li><span class="t-year">1949</span><span class="t-body">Constitution <strong>adopted 26 November 1949</strong></span></li>
+      <li><span class="t-year">1950</span><span class="t-body">Constitution <strong>came into force 26 January 1950</strong></span></li>
+      <li><span class="t-year">1976</span><span class="t-body"><strong>42nd Constitutional Amendment Act</strong><span class="detail">Added Fundamental Duties (Art. 51A / Part IVA), on Swaran Singh Committee's recommendation — 11 duties</span></span></li>
+      <li><span class="t-year">1990</span><span class="t-body"><strong>National Commission for Women Act, 1990</strong><span class="detail">Inter-State Council also established this year under Art. 263, on Sarkaria Commission's recommendation</span></span></li>
+      <li><span class="t-year">1992</span><span class="t-body"><strong>73rd &amp; 74th Constitutional Amendment Acts, 1992</strong><span class="detail">73rd — Panchayati Raj (Part IX + 11th Schedule) · 74th — Municipalities (Part IXA + 12th Schedule)<br>National Commission for Women constituted this year</span></span></li>
+      <li><span class="t-year">1993</span><span class="t-body"><strong>Protection of Human Rights Act, 1993</strong> — established the NHRC<span class="detail">Election Commission becomes multi-member from this year</span></span></li>
+      <li><span class="t-year">2002</span><span class="t-body"><strong>86th Constitutional Amendment Act, 2002</strong><span class="detail">Inserted Art. 21A (Right to Education); added parents' duty to Art. 51A</span></span></li>
+      <li><span class="t-year">2009</span><span class="t-body"><strong>Right of Children to Free &amp; Compulsory Education (RTE) Act, 2009</strong> — implements Art. 21A</span></li>
+      <li><span class="t-year">2015</span><span class="t-body"><strong>NITI Aayog</strong> established 1 January 2015 (Cabinet resolution) — replaced the Planning Commission</span></li>
+      <li><span class="t-year">2016</span><span class="t-body"><strong>101st Constitutional Amendment Act, 2016</strong> — introduced GST; created the GST Council</span></li>
+    </ul>
+  </section>
+
+  <section id="articles">
+    <h2><span class="num">02</span> Article Quick-Reference</h2>
+    <p class="section-note">Grouped by theme so you can scan by topic in the exam hall.</p>
+
+    <div class="art-group">
+      <h3>Union Executive — President, PM, Council of Ministers</h3>
+      <div class="art-list">
+        <div class="art-row"><span class="art-tag">Art. 53</span><span>All executive power of the Union vested in the President</span></div>
+        <div class="art-row"><span class="art-tag">Art. 54–55</span><span>Election of President — Electoral College, proportional representation, single transferable vote; vote-value formula</span></div>
+        <div class="art-row"><span class="art-tag">Art. 71</span><span>Disputes on President's election decided by the Supreme Court</span></div>
+        <div class="art-row"><span class="art-tag">Art. 72</span><span>President's power to grant pardons, reprieves, respites, remissions</span></div>
+        <div class="art-row"><span class="art-tag">Art. 74</span><span>Council of Ministers aids &amp; advises the President</span></div>
+        <div class="art-row"><span class="art-tag">Art. 75</span><span>Council of Ministers collectively responsible to the Lok Sabha</span></div>
+        <div class="art-row"><span class="art-tag">Art. 78</span><span>PM's duty to communicate Cabinet decisions to the President</span></div>
+        <div class="art-row"><span class="art-tag">Art. 123</span><span>President's power to promulgate ordinances (Parliament not in session)</span></div>
+        <div class="art-row"><span class="art-tag">Art. 143</span><span>President may seek the Supreme Court's advisory opinion</span></div>
+        <div class="art-row"><span class="art-tag">Art. 167</span><span>CM's duty to furnish information to the Governor</span></div>
+        <div class="art-row"><span class="art-tag">Art. 352 / 356 / 360</span><span>National Emergency / President's Rule / Financial Emergency</span></div>
+      </div>
+    </div>
+
+    <div class="art-group">
+      <h3>Fundamental Rights — Part III</h3>
+      <div class="art-list">
+        <div class="art-row"><span class="art-tag">Art. 14</span><span>Equality before law &amp; equal protection of laws</span></div>
+        <div class="art-row"><span class="art-tag">Art. 15</span><span>Prohibition of discrimination (religion, race, caste, sex, birthplace)</span></div>
+        <div class="art-row"><span class="art-tag">Art. 16</span><span>Equality of opportunity in public employment</span></div>
+        <div class="art-row"><span class="art-tag">Art. 17</span><span>Abolition of untouchability</span></div>
+        <div class="art-row"><span class="art-tag">Art. 18</span><span>Abolition of titles</span></div>
+        <div class="art-row"><span class="art-tag">Art. 19</span><span>Six freedoms (speech, assembly, association, movement, residence, profession)</span></div>
+        <div class="art-row"><span class="art-tag">Art. 21A</span><span>Right to free &amp; compulsory education, ages 6–14 (86th Amdt, 2002)</span></div>
+        <div class="art-row"><span class="art-tag">Art. 23</span><span>Prohibition of human trafficking &amp; forced labour ('begar')</span></div>
+        <div class="art-row"><span class="art-tag">Art. 32</span><span>Right to Constitutional Remedies — "heart and soul" (Ambedkar); 5 writs</span></div>
+        <div class="art-row"><span class="art-tag">Art. 226</span><span>High Court's writ power — wider than Art. 32, "any other purpose"</span></div>
+      </div>
+    </div>
+
+    <div class="art-group">
+      <h3>DPSP &amp; Fundamental Duties — Parts IV &amp; IVA</h3>
+      <div class="art-list">
+        <div class="art-row"><span class="art-tag">Art. 36–51</span><span>Directive Principles of State Policy (Part IV)</span></div>
+        <div class="art-row"><span class="art-tag">Art. 37</span><span>DPSP declared non-justiciable, yet "fundamental in governance"</span></div>
+        <div class="art-row"><span class="art-tag">Art. 40</span><span>Gandhian — organise village panchayats (Gram Swaraj)</span></div>
+        <div class="art-row"><span class="art-tag">Art. 43</span><span>Gandhian — promote cottage industries</span></div>
+        <div class="art-row"><span class="art-tag">Art. 46</span><span>Gandhian — educational/economic interests of SC/ST &amp; weaker sections</span></div>
+        <div class="art-row"><span class="art-tag">Art. 47</span><span>Gandhian — nutrition, public health, prohibition of intoxicants</span></div>
+        <div class="art-row"><span class="art-tag">Art. 48</span><span>Gandhian — scientific agriculture; bans cow slaughter</span></div>
+        <div class="art-row"><span class="art-tag">Art. 51A</span><span>Fundamental Duties, Part IVA — 11 duties (added by 42nd Amdt, 1976)</span></div>
+      </div>
+    </div>
+
+    <div class="art-group">
+      <h3>Centre-State Relations</h3>
+      <div class="art-list">
+        <div class="art-row"><span class="art-tag">Art. 245</span><span>Territorial extent of Union / State laws</span></div>
+        <div class="art-row"><span class="art-tag">Art. 248</span><span>Residuary powers vest in Parliament</span></div>
+        <div class="art-row"><span class="art-tag">Art. 249</span><span>Rajya Sabha 2/3 resolution — Parliament may legislate on a State subject</span></div>
+        <div class="art-row"><span class="art-tag">Art. 250</span><span>Parliament may legislate on State subjects during National Emergency</span></div>
+        <div class="art-row"><span class="art-tag">Art. 252</span><span>2+ States request Parliament to legislate for them</span></div>
+        <div class="art-row"><span class="art-tag">Art. 253</span><span>Parliament legislates to implement international treaties</span></div>
+        <div class="art-row"><span class="art-tag">Art. 254</span><span>Union law prevails over State law on Concurrent List conflict</span></div>
+        <div class="art-row"><span class="art-tag">Art. 256–257</span><span>States must comply with Union laws; Union directs on communications/railways</span></div>
+        <div class="art-row"><span class="art-tag">Art. 258</span><span>President may entrust Union functions to States (and vice versa)</span></div>
+        <div class="art-row"><span class="art-tag">Art. 262</span><span>Adjudication of inter-State river disputes</span></div>
+        <div class="art-row"><span class="art-tag">Art. 263</span><span>Inter-State Council</span></div>
+        <div class="art-row"><span class="art-tag">Art. 268–270</span><span>Taxes: State-collected (268) · Union-collected-assigned (269) · Union-collected-shared (270)</span></div>
+        <div class="art-row"><span class="art-tag">Art. 275</span><span>Statutory grants-in-aid to States</span></div>
+        <div class="art-row"><span class="art-tag">Art. 280</span><span>Finance Commission</span></div>
+        <div class="art-row"><span class="art-tag">Art. 282</span><span>Discretionary grants (Union &amp; States)</span></div>
+        <div class="art-row"><span class="art-tag">Art. 292–293</span><span>Union may borrow anywhere; States only domestically (need Union consent if indebted)</span></div>
+      </div>
+    </div>
+
+    <div class="art-group">
+      <h3>Constitutional Bodies &amp; Amendment</h3>
+      <div class="art-list">
+        <div class="art-row"><span class="art-tag">Art. 324</span><span>Election Commission of India</span></div>
+        <div class="art-row"><span class="art-tag">Art. 368</span><span>Amendment procedure — 3 tiers (simple majority / special majority / +State ratification)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="numbers">
+    <h2><span class="num">03</span> Numbers to Remember</h2>
+    <p class="section-note">Counts, schedules and thresholds that examiners love.</p>
+    <div class="num-grid">
+      <div class="num-card"><div class="big">395</div><div class="label">Original number of Articles in the Constitution</div></div>
+      <div class="num-card"><div class="big">389 → 299</div><div class="label">Constituent Assembly members, before / after Partition</div></div>
+      <div class="num-card"><div class="big">11</div><div class="label">Sessions of the Constituent Assembly (Dec 1946 – Nov 1949)</div></div>
+      <div class="num-card"><div class="big">~10%</div><div class="label">Franchise extended under the GoI Act, 1935</div></div>
+      <div class="num-card"><div class="big">75%</div><div class="label">Share of the Constitution borrowed from the GoI Act, 1935</div></div>
+      <div class="num-card"><div class="big">11</div><div class="label">Fundamental Duties under Art. 51A</div></div>
+      <div class="num-card"><div class="big">5</div><div class="label">Writs under Art. 32 / 226</div></div>
+      <div class="num-card"><div class="big">1/3</div><div class="label">Minimum reservation for SC/ST/women in Panchayati Raj &amp; Municipal bodies</div></div>
+      <div class="num-card"><div class="big">29</div><div class="label">Subjects in the 11th Schedule (Panchayati Raj)</div></div>
+      <div class="num-card"><div class="big">18</div><div class="label">Functions in the 12th Schedule (Municipalities)</div></div>
+      <div class="num-card"><div class="big">~100 / ~61 / ~52</div><div class="label">7th Schedule — Union / State / Concurrent List subjects (originally 97 / 66 / 47)</div></div>
+      <div class="num-card"><div class="big">1 + 4</div><div class="label">Finance Commission — Chairman + 4 members, every 5 years</div></div>
+      <div class="num-card"><div class="big">CEC + 2</div><div class="label">Current strength of the Election Commission</div></div>
+      <div class="num-card"><div class="big">7</div><div class="label">Pillars of NITI Aayog</div></div>
+    </div>
+  </section>
+
+  <section id="writs">
+    <h2><span class="num">04</span> The Five Writs (Art. 32 / 226)</h2>
+    <div class="writs">
+      <span class="writ-chip">Habeas Corpus</span>
+      <span class="writ-chip">Mandamus</span>
+      <span class="writ-chip">Prohibition</span>
+      <span class="writ-chip">Certiorari</span>
+      <span class="writ-chip">Quo Warranto</span>
+    </div>
+    <p class="section-note" style="margin-top:12px;">Habeas Corpus — produce a detained person · Mandamus — directs a public duty · Prohibition — stops a lower court exceeding jurisdiction · Certiorari — quashes a lower court's order · Quo Warranto — questions authority to hold a public office</p>
+  </section>
+
+  <footer>Compiled from Units I–V · every dated Act, Amendment and Article mentioned in the notes</footer>
+</div>
+</body>
+</html>

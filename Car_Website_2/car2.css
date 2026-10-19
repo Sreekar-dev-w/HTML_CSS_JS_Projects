@@ -1,0 +1,160 @@
+body {
+  background-image: url(../Accessories/ChatGPT\ Image\ May\ 13\,\ 2026\,\ 03_13_02\ PM.png);
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.logo {
+  display: flex;
+  justify-content: center;
+  font-family: "P";
+  color: white;
+  font-size: 25px;
+}
+.nav {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.nav1 {
+  display: flex;
+  gap: 40px;
+  margin-top: 50px;
+  color: black;
+}
+.nav1 a {
+  color: black;
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+.hero-content {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Orbitron";
+  color: grey;
+  text-align: center;
+}
+.hero-content p {
+  width: 300px;
+  margin-top: 40px;
+  color: white;
+}
+.stats {
+  display: flex;
+  color: aliceblue;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+}
+.stat-box {
+  display: flex;
+  flex-direction: column;
+
+  text-align: center;
+  width: 200px;
+  margin-top: 100px;
+  background-color: rgba(173, 216, 230, 0.2);
+  border-radius: 20px;
+  background-color: rgba(11, 11, 11, 0.4);
+  backdrop-filter: blur(10px);
+  font-family: "Orbitron";
+}
+.btn1 {
+  color: white;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: rgba(11, 11, 11, 0.4);
+  backdrop-filter: blur(10px);
+  width: 200px;
+  height: auto;
+  gap: 20px;
+  font-family: "Orbitron";
+}
+.nav1 a:hover {
+  color: #00d9ff;
+
+  text-shadow: 0 0 10px #00d9ff;
+}
+.hero-content h1 {
+  font-size: 50px;
+
+  text-shadow:
+    0 0 5px rgba(255, 255, 255, 0.7),
+    0 0 10px rgba(255, 255, 255, 0.777);
+}
+.hero-content h3 {
+  margin-top: -20px;
+
+  letter-spacing: 3px;
+}
+.btn1 {
+  transition: 0.3s ease;
+
+  cursor: pointer;
+}
+.btn1:hover {
+  transform: scale(1.05);
+
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+}
+.stat-box:hover {
+  transform: translateY(-10px);
+
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+.stat-box {
+  transition: 0.4s ease;
+}
+body::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  z-index: -1;
+}
+.hero-content {
+  animation: fadeIn 1.5s ease;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+body {
+  overflow-x: hidden;
+}
+@font-face {
+  font-family: "P";
+
+  src: url("../Fonts/porscha.ttf") format("truetype");
+}
+body::after {
+  content: "";
+
+  position: fixed;
+
+  inset: 0;
+
+  background:
+    radial-gradient(circle at right, rgba(255, 80, 0, 0.18), transparent 35%),
+    radial-gradient(circle at left, rgba(0, 150, 255, 0.08), transparent 30%);
+
+  pointer-events: none;
+}

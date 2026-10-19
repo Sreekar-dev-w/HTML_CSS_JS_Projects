@@ -1,0 +1,75 @@
+body {
+  background-image: url(../Accessories/HD\ Wallpaper\ High\ Rise\ Building\ City\ New\ York.jpg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+h1 {
+  color: white;
+}
+p {
+  color: cyan;
+}
+.card {
+  width: 350px;
+  backdrop-filter: blur(1px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  padding: 40px;
+
+  text-align: center;
+
+  border-radius: 20px;
+
+  background: rgba(20, 20, 20, 0.8);
+
+  box-shadow:
+    -5px 0px 20px cyan,
+    5px 0px 20px magenta;
+}
+
+img {
+  width: 150px;
+
+  height: 150px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  box-shadow: 0px 0px 20px cyan;
+}
+
+button {
+  padding: 12px 25px;
+
+  margin: 10px;
+
+  border-radius: 12px;
+
+  border: none;
+
+  cursor: pointer;
+
+  background-color: #111;
+
+  color: white;
+
+  box-shadow:
+    -3px 0px 10px cyan,
+    3px 0px 10px magenta;
+  transition: 0.3s;
+}
+button:hover {
+  transform: scale(1.08);
+
+  background-color: cyan;
+
+  color: black;
+}
+img:hover {
+  transform: rotate(5deg);
+
+  transition: 0.3s;
+}

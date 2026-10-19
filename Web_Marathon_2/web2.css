@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+}
+
+.college-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: white;
+}
+
+.logo {
+  width: 120px;
+}
+
+.building {
+  width: 250px;
+}
+
+.title {
+  text-align: center;
+}
+
+.title h1 {
+  color: #0b2f7a;
+}
+
+.title h2 {
+  color: #0b2f7a;
+  margin-top: 10px;
+}
+
+nav {
+  background: #003a8c;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+nav li {
+  color: white;
+  padding: 15px 30px;
+  cursor: pointer;
+}
+
+nav li:hover {
+  background: #0056d6;
+}
+
+.about {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  background: white;
+}
+
+.about img {
+  width: 180px;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about h2 {
+  color: #003a8c;
+  margin-bottom: 15px;
+}
+
+.courses {
+  padding: 30px;
+  background: white;
+}
+
+.courses h2 {
+  color: #003a8c;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #0056d6;
+  color: white;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: center;
+}
+
+.faculty {
+  padding: 30px;
+  background: white;
+}
+
+.faculty h2 {
+  color: #003a8c;
+}
+
+.faculty-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.card {
+  width: 250px;
+  text-align: center;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+}
+
+.media {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+  background: white;
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 30px;
+}
+
+.link-card {
+  background: white;
+  width: 250px;
+  text-align: center;
+  padding: 30px;
+  border-radius: 10px;
+  border: 2px solid #003a8c;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  background: #00245c;
+  color: white;
+  padding: 30px;
+}
